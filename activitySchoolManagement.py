@@ -7,13 +7,13 @@ class Person:
         return self.__age
 
 
-class Student(Person):
-    def study(self):
-        print(self.name, "is studying")
+class Teacher(Person):
+    def teach(self):
+        print(self.name, "is teaching")
 
 
-student1 = Student("Lina", 20)
+teacher1 = Teacher("Mona", 30)
 
-print("Name:", student1.name)
-print("Age:", student1.get_age())
-student1.study()
+print("Name:", teacher1.name)
+print("Age:", teacher1.get_age())
+teacher1.teach()
