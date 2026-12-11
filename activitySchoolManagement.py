@@ -56,3 +56,13 @@ for person in people:
         person.manage_school()
 
     print()
+
+
+
+# Reflection Answers:
+
+# 1. Encapsulation keeps private information protected.
+# 2. Student gets the features of Person through inheritance.
+# 3. role() gives different outputs because each class has its own method.
+# 4. Person is abstract because it serves as a blueprint for other classes.
+# 5. The four pillars help protect data, reuse code, perform different actions, and organize the program.
